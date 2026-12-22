@@ -1,0 +1,31 @@
+﻿id,name,layer,category,status,proof_pattern,needs_new_axiom,notes
+A-001,add_zero,algebra,schema,CLEARED,rfl,0,定义展开即恒等式
+A-002,mul_one,algebra,schema,CLEARED,rfl,0,同上
+A-003,zero_add,algebra,schema,CLEARED,rfl,0,对称副本可合并
+A-004,one_mul,algebra,schema,CLEARED,rfl,0,同上
+A-005,sub_self,algebra,schema,CLEARED,rfl,0,归约到 add_neg
+A-006,True_intro,logic,placeholder,CANDIDATE,trivial,0,结论 True 的空公理
+A-007,and_true,logic,placeholder,CANDIDATE,trivial,0,vacuous 形态
+A-008,not_false,logic,placeholder,CANDIDATE,False.elim,0,vacuous 形态
+A-009,eq_refl_def,logic,definitional,CLEARED,definition,0,应降级为定义
+A-010,add_comm_schema,algebra,schema,CANDIDATE,induction,0,模式实例可证明
+A-011,mul_comm_schema,algebra,schema,CANDIDATE,induction,0,同上
+A-012,le_refl,order,schema,CLEARED,rfl,0,
+A-013,le_trans_ax,order,primitive,OPEN,,0,疑似真本原
+A-014,zfc_extensionality,set,primitive,OPEN,,0,外部基础对齐
+A-015,zfc_pairing,set,primitive,OPEN,,0,外部基础对齐
+A-016,zfc_union,set,primitive,OPEN,,0,外部基础对齐
+A-017,zfc_power,set,primitive,OPEN,,0,外部基础对齐
+A-018,zfc_infinity,set,primitive,OPEN,,0,外部基础对齐
+A-019,zfc_replacement,schema,primitive,OPEN,,0,模式形式
+A-020,zfc_regularity,set,primitive,OPEN,,0,
+A-021,chern_simons_level,physics_core,placeholder,OPEN,,1,物理核心占位 137 相关禁止当结果
+A-022,einstein_cartan_ax,physics_core,placeholder,OPEN,,1,物理核心占位
+A-023,spectral_action_ax,physics_core,placeholder,OPEN,,1,物理核心占位
+A-024,dirichlet_char_def,analysis,definitional,CLEARED,definition,0,定义性扩展
+A-025,dedekind_int_def,algebra,definitional,CLEARED,definition,0,定义性扩展
+A-026,cramér_rao_true,info_geometry,placeholder,REFUTED_AS_THEOREM,trivial,0,负对照：结论 True 冒充定理（上游教训 T-待1）
+A-027,dummy_vacuous,logic,placeholder,REFUTED_AS_THEOREM,trivial,0,负对照：前提永假
+A-028,hol_mp_rule,logic,primitive,OPEN,,0,推理规则非公理
+A-029,cic_conv,logic,primitive,OPEN,,0,基础判断
+A-030,definition_dummy,algebra,definitional,CANDIDATE,definition,0,可降级定义
