@@ -1,0 +1,1513 @@
+{
+ "axioms": [
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 222
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 253
+  },
+  {
+   "name": "strong_solution_uniqueness",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 286
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 320
+  },
+  {
+   "name": "leray_hopf_existence",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 357
+  },
+  {
+   "name": "energy_dissipation_bound",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 395
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 441
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean",
+   "line": 485
+  },
+  {
+   "name": "couplingHierarchy",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 517
+  },
+  {
+   "name": "emergentEinsteinEquation",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 568
+  },
+  {
+   "name": "chargeQuantization",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 624
+  },
+  {
+   "name": "emergentBlackHoleEntropy",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 665
+  },
+  {
+   "name": "protonLifetimePrediction",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 709
+  },
+  {
+   "name": "alphaRunningDeviation",
+   "file": "academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean",
+   "line": 750
+  },
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 353
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 399
+  },
+  {
+   "name": "global_existence_small_data",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 405
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 422
+  },
+  {
+   "name": "strong_solution_uniqueness",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 432
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 457
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 467
+  },
+  {
+   "name": "leray_hopf_existence",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 499
+  },
+  {
+   "name": "local_regularity_holds",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 516
+  },
+  {
+   "name": "global_weak_existence",
+   "file": "archive/sylva_complete/NavierStokes.lean",
+   "line": 522
+  },
+  {
+   "name": "error_bound_axiom",
+   "file": "archive/sylva_complete/archive/ZetaVerifier_fixed_v3.lean",
+   "line": 231
+  },
+  {
+   "name": "majorana_anticommutation",
+   "file": "papers/topo_quantum_internet/topo_quantum_internet_Formalization.lean",
+   "line": 63
+  },
+  {
+   "name": "FirstFourZerosRH",
+   "file": "releases/quarantine/RiemannHypothesis_2026_04_variational_bootstrap.lean",
+   "line": 289
+  },
+  {
+   "name": "yang_mills_mass_gap_axiom",
+   "file": "releases/src/Complexity.lean",
+   "line": 958
+  },
+  {
+   "name": "hodge_conjecture_axiom",
+   "file": "releases/src/Hodge.lean",
+   "line": 483
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "releases/src/NavierStokes.lean",
+   "line": 444
+  },
+  {
+   "name": "FirstFourZerosRH",
+   "file": "releases/src/RiemannHypothesis.lean",
+   "line": 324
+  },
+  {
+   "name": "BerryConnection_GaugeTransformationLaw",
+   "file": "sylva_formalization/SylvaFormalization/BerryConnection.lean",
+   "line": 240
+  },
+  {
+   "name": "exteriorDerivativeOfBerryConnection",
+   "file": "sylva_formalization/SylvaFormalization/BerryConnection.lean",
+   "line": 311
+  },
+  {
+   "name": "BerryPhase_GaugeInvariance",
+   "file": "sylva_formalization/SylvaFormalization/BerryConnection.lean",
+   "line": 386
+  },
+  {
+   "name": "BerryConnection_AsPrincipalBundleConnection",
+   "file": "sylva_formalization/SylvaFormalization/BerryConnection.lean",
+   "line": 437
+  },
+  {
+   "name": "NonAbelBerryConnection_AbelLimit",
+   "file": "sylva_formalization/SylvaFormalization/BerryConnection.lean",
+   "line": 502
+  },
+  {
+   "name": "BerryCurvature_KuboFormula",
+   "file": "sylva_formalization/SylvaFormalization/BerryCurvature.lean",
+   "line": 186
+  },
+  {
+   "name": "FirstChernNumber_Integrality",
+   "file": "sylva_formalization/SylvaFormalization/BerryCurvature.lean",
+   "line": 310
+  },
+  {
+   "name": "SchrodingerEquation_BlochBasis",
+   "file": "sylva_formalization/SylvaFormalization/BlochTheorem.lean",
+   "line": 240
+  },
+  {
+   "name": "BrillouinZone_IsTorus",
+   "file": "sylva_formalization/SylvaFormalization/BlochTheorem.lean",
+   "line": 321
+  },
+  {
+   "name": "causalNetworkChernSimonsLevel",
+   "file": "sylva_formalization/SylvaFormalization/ChernSimons.lean",
+   "line": 455
+  },
+  {
+   "name": "spectralConvergence",
+   "file": "sylva_formalization/SylvaFormalization/ContinuumLimit.lean",
+   "line": 505
+  },
+  {
+   "name": "continuumLimitTheorem",
+   "file": "sylva_formalization/SylvaFormalization/ContinuumLimit.lean",
+   "line": 536
+  },
+  {
+   "name": "couplingHierarchy",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification.lean",
+   "line": 537
+  },
+  {
+   "name": "emergentEinsteinEquation",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification.lean",
+   "line": 588
+  },
+  {
+   "name": "couplingHierarchy",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification_FINAL.lean",
+   "line": 626
+  },
+  {
+   "name": "emergentEinsteinEquation",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification_FINAL.lean",
+   "line": 685
+  },
+  {
+   "name": "couplingHierarchy",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean",
+   "line": 517
+  },
+  {
+   "name": "emergentEinsteinEquation",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean",
+   "line": 568
+  },
+  {
+   "name": "chargeQuantization",
+   "file": "sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean",
+   "line": 624
+  },
+  {
+   "name": "ParallelTransport",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory.lean",
+   "line": 167
+  },
+  {
+   "name": "InstantonModuliDimension",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory.lean",
+   "line": 383
+  },
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 222
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 253
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 323
+  },
+  {
+   "name": "leray_hopf_existence",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 376
+  },
+  {
+   "name": "energy_dissipation_bound",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 424
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 470
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes.lean",
+   "line": 514
+  },
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 222
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 253
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 323
+  },
+  {
+   "name": "leray_hopf_existence",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 360
+  },
+  {
+   "name": "energy_dissipation_bound",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 398
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 444
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean",
+   "line": 489
+  },
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 222
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 253
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 323
+  },
+  {
+   "name": "leray_hopf_existence",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 360
+  },
+  {
+   "name": "energy_dissipation_bound",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 398
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 444
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean",
+   "line": 488
+  },
+  {
+   "name": "thermodynamicLimitExists",
+   "file": "sylva_formalization/SylvaFormalization/NumericalVerification.lean",
+   "line": 217
+  },
+  {
+   "name": "finite_element_singular_degradation",
+   "file": "sylva_formalization/SylvaFormalization/NumericalVerification.lean",
+   "line": 340
+  },
+  {
+   "name": "HolographicEntanglementEntropy",
+   "file": "sylva_formalization/SylvaFormalization/QuantumGravity.lean",
+   "line": 91
+  },
+  {
+   "name": "BlackHoleInformation",
+   "file": "sylva_formalization/SylvaFormalization/QuantumGravity.lean",
+   "line": 229
+  },
+  {
+   "name": "ER_EPR",
+   "file": "sylva_formalization/SylvaFormalization/QuantumGravity.lean",
+   "line": 268
+  },
+  {
+   "name": "JTGravitySYK",
+   "file": "sylva_formalization/SylvaFormalization/QuantumGravity.lean",
+   "line": 310
+  },
+  {
+   "name": "RH_statement",
+   "file": "sylva_formalization/SylvaFormalization/RiemannHypothesis.lean",
+   "line": 83
+  },
+  {
+   "name": "nontrivial_zero_in_critical_strip",
+   "file": "sylva_formalization/SylvaFormalization/RiemannHypothesis.lean",
+   "line": 208
+  },
+  {
+   "name": "zero_conjugate_symmetry",
+   "file": "sylva_formalization/SylvaFormalization/RiemannHypothesis.lean",
+   "line": 267
+  },
+  {
+   "name": "hardys_theorem_infinitely_many_zeros_on_line",
+   "file": "sylva_formalization/SylvaFormalization/RiemannHypothesis.lean",
+   "line": 332
+  },
+  {
+   "name": "zero_density_lower_bound_critical_line",
+   "file": "sylva_formalization/SylvaFormalization/RiemannHypothesis.lean",
+   "line": 348
+  },
+  {
+   "name": "SAT_is_NPComplete",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 1720
+  },
+  {
+   "name": "ThreeSAT_is_NPComplete",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 1761
+  },
+  {
+   "name": "CircuitSAT_is_NPComplete",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 1947
+  },
+  {
+   "name": "SAT_CircuitSAT_equivalent",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 1990
+  },
+  {
+   "name": "planar_3sat_np_complete",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 2127
+  },
+  {
+   "name": "max_2sat_apx_hardness",
+   "file": "sylva_formalization/SylvaFormalization/SAT.lean",
+   "line": 2137
+  },
+  {
+   "name": "spectralDimension_completeGraph_divergence",
+   "file": "sylva_formalization/SylvaFormalization/SpectralAction.lean",
+   "line": 581
+  },
+  {
+   "name": "LayerTransitionTheorem",
+   "file": "sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean",
+   "line": 244
+  },
+  {
+   "name": "StratifiedBerryPhaseTheorem",
+   "file": "sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean",
+   "line": 293
+  },
+  {
+   "name": "Z2BerryPhase",
+   "file": "sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean",
+   "line": 314
+  },
+  {
+   "name": "universal_constant_derivation",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_CategoryTheory.lean",
+   "line": 459
+  },
+  {
+   "name": "causal_precedence_transitive_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Causality.lean",
+   "line": 148
+  },
+  {
+   "name": "arrow_of_time_from_past_hypothesis_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Causality.lean",
+   "line": 270
+  },
+  {
+   "name": "VicsekPhaseTransition",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_CollectiveIntelligence.lean",
+   "line": 656
+  },
+  {
+   "name": "GaltonOxAccuracy",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_CollectiveIntelligence.lean",
+   "line": 973
+  },
+  {
+   "name": "mathematics_is_hub_domain",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ConnectionLaws.lean",
+   "line": 1698
+  },
+  {
+   "name": "bridge_conjecture",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_ConsciousnessBridge.lean",
+   "line": 200
+  },
+  {
+   "name": "systematicity_principle",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 153
+  },
+  {
+   "name": "blending_optimality",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 225
+  },
+  {
+   "name": "feathers_exaptation",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 400
+  },
+  {
+   "name": "novelty_search_deception_advantage",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 460
+  },
+  {
+   "name": "schumpeter_growth_thesis",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 511
+  },
+  {
+   "name": "pasteur_principle",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 595
+  },
+  {
+   "name": "creativity_universal_search",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean",
+   "line": 636
+  },
+  {
+   "name": "duality_preserves_maxwell",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Duality.lean",
+   "line": 167
+  },
+  {
+   "name": "hamiltonian_energy_conservation_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean",
+   "line": 227
+  },
+  {
+   "name": "master_equation_probability_conservation_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean",
+   "line": 471
+  },
+  {
+   "name": "boltzmann_h_nonnegative_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean",
+   "line": 633
+  },
+  {
+   "name": "h_theorem_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean",
+   "line": 685
+  },
+  {
+   "name": "utilitarian_monotonic",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Ethics.lean",
+   "line": 57
+  },
+  {
+   "name": "sgd_generalization",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Evolution.lean",
+   "line": 1616
+  },
+  {
+   "name": "weight_sharing_reduces_cost",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Evolution.lean",
+   "line": 1624
+  },
+  {
+   "name": "integral_control_eliminates_steady_state_error",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Feedback.lean",
+   "line": 352
+  },
+  {
+   "name": "moyal_star_associative_axiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Geometry.lean",
+   "line": 436
+  },
+  {
+   "name": "physical_univalence",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_HomotopyType.lean",
+   "line": 78
+  },
+  {
+   "name": "P_neq_NP",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Incompleteness.lean",
+   "line": 303
+  },
+  {
+   "name": "shannon_entropy_maximum",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Information.lean",
+   "line": 175
+  },
+  {
+   "name": "von_neumann_entropy_subadditivity",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Information.lean",
+   "line": 252
+  },
+  {
+   "name": "small_world_property",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Network.lean",
+   "line": 218
+  },
+  {
+   "name": "ba_model_scale_free",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Network.lean",
+   "line": 287
+  },
+  {
+   "name": "value_iteration_convergence",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean",
+   "line": 214
+  },
+  {
+   "name": "ramsey_golden_rule",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean",
+   "line": 423
+  },
+  {
+   "name": "metabolic_control_summation",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean",
+   "line": 503
+  },
+  {
+   "name": "yinyang_implies_er_epr",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_QuantumGravity.lean",
+   "line": 130
+  },
+  {
+   "name": "it_from_qubit",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean",
+   "line": 98
+  },
+  {
+   "name": "quantum_information_unity",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean",
+   "line": 172
+  },
+  {
+   "name": "page_curve_continuous",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean",
+   "line": 221
+  },
+  {
+   "name": "TalebTrichotomyClassification",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 662
+  },
+  {
+   "name": "ResilienceEfficiencyTradeoffAxiom",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 681
+  },
+  {
+   "name": "RobustStabilityTheorem",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 715
+  },
+  {
+   "name": "LipschitzBoundProperty",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 723
+  },
+  {
+   "name": "AdaptiveResilienceImprovement",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 845
+  },
+  {
+   "name": "EcosystemResiliencePositive",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 857
+  },
+  {
+   "name": "FinancialContagionNonlinear",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean",
+   "line": 864
+  },
+  {
+   "name": "kuramoto_symmetry_breaking_phase_transition",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean",
+   "line": 808
+  },
+  {
+   "name": "symmetry_determines_universality_class",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean",
+   "line": 867
+  },
+  {
+   "name": "gauge_symmetry_implies_topological_invariants",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean",
+   "line": 981
+  },
+  {
+   "name": "universal_symmetry_exists",
+   "file": "sylva_formalization/SylvaFormalization/SYLVA_UniversalSymmetry.lean",
+   "line": 207
+  },
+  {
+   "name": "GLRep",
+   "file": "sylva_formalization/SylvaFormalization/SymmetricFunctions.lean",
+   "line": 485
+  },
+  {
+   "name": "torsion_finite",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 69
+  },
+  {
+   "name": "MordellWeil_finite_generated",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 121
+  },
+  {
+   "name": "weak_MordellWeil",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 178
+  },
+  {
+   "name": "descent_lemma",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 184
+  },
+  {
+   "name": "canonical_height_quadratic",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 216
+  },
+  {
+   "name": "canonical_height_positive",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 220
+  },
+  {
+   "name": "height_pairing_positive_definite",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 229
+  },
+  {
+   "name": "Regulator_positive",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 260
+  },
+  {
+   "name": "BSD_known_rank_0",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 321
+  },
+  {
+   "name": "BSD_known_rank_1",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 325
+  },
+  {
+   "name": "Gross_Zagier_formula",
+   "file": "sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean",
+   "line": 333
+  },
+  {
+   "name": "couplingHierarchy",
+   "file": "sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean",
+   "line": 511
+  },
+  {
+   "name": "emergentEinsteinEquation",
+   "file": "sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean",
+   "line": 562
+  },
+  {
+   "name": "chargeQuantization",
+   "file": "sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean",
+   "line": 618
+  },
+  {
+   "name": "error_bound_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/ZetaVerifier_fixed_v3.lean",
+   "line": 193
+  },
+  {
+   "name": "blochState_normalized",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean",
+   "line": 237
+  },
+  {
+   "name": "BlochState.differentiable",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean",
+   "line": 286
+  },
+  {
+   "name": "fderiv_commute_Berry",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean",
+   "line": 842
+  },
+  {
+   "name": "brillouinZone_homeo_torus_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean",
+   "line": 331
+  },
+  {
+   "name": "SchrodingerOperator",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean",
+   "line": 467
+  },
+  {
+   "name": "SchrodingerEigenvalueProblem",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean",
+   "line": 482
+  },
+  {
+   "name": "BlochBasisCompleteness",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean",
+   "line": 569
+  },
+  {
+   "name": "partialTraceB",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 291
+  },
+  {
+   "name": "partialTraceA",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 292
+  },
+  {
+   "name": "partialTraceB_PosSemidef",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 295
+  },
+  {
+   "name": "partialTraceB_trace",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 297
+  },
+  {
+   "name": "partialTraceA_PosSemidef",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 299
+  },
+  {
+   "name": "partialTraceA_trace",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean",
+   "line": 301
+  },
+  {
+   "name": "CookLevin",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean",
+   "line": 372
+  },
+  {
+   "name": "IsPlanar",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean",
+   "line": 541
+  },
+  {
+   "name": "planar_3sat_np_complete",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean",
+   "line": 645
+  },
+  {
+   "name": "P_neq_NP",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean",
+   "line": 707
+  },
+  {
+   "name": "PSL2R_isometry_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 165
+  },
+  {
+   "name": "HyperbolicLaplacian_invariant",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 260
+  },
+  {
+   "name": "Selberg_Eigenvalue_Conjecture",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 303
+  },
+  {
+   "name": "PrimeGeodesicTheorem",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 350
+  },
+  {
+   "name": "SelbergZeta_analytic_continuation",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 376
+  },
+  {
+   "name": "trivialZerosFromGammaPoles",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 433
+  },
+  {
+   "name": "HilbertPolya_Conjecture_statement",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 481
+  },
+  {
+   "name": "WeilExplicitFormula_Riemann",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 586
+  },
+  {
+   "name": "SelbergTraceFormula",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 598
+  },
+  {
+   "name": "Lindenstrauss_QUE_theorem",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean",
+   "line": 633
+  },
+  {
+   "name": "energyMomentumConservation",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean",
+   "line": 547
+  },
+  {
+   "name": "NambuGoto_eq_Polyakov_classical",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean",
+   "line": 593
+  },
+  {
+   "name": "holographicPrinciple",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean",
+   "line": 866
+  },
+  {
+   "name": "holographic_entropy_bound",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVABridging_Theorems_v5_42.lean",
+   "line": 325
+  },
+  {
+   "name": "BerryConnection_GaugeTransformationLaw",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_BerryGaugeTransformation_v5_44.lean",
+   "line": 5
+  },
+  {
+   "name": "causal_precedence_reflexive_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 101
+  },
+  {
+   "name": "causal_precedence_transitive_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 105
+  },
+  {
+   "name": "H_theorem",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 591
+  },
+  {
+   "name": "DensityOperatorTrace",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 603
+  },
+  {
+   "name": "DensityOperatorLog",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 608
+  },
+  {
+   "name": "arrow_of_time_from_past_hypothesis_axiom",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean",
+   "line": 698
+  },
+  {
+   "name": "hjb_satisfaction",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean",
+   "line": 83
+  },
+  {
+   "name": "q_learning_convergence",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean",
+   "line": 534
+  },
+  {
+   "name": "metabolic_control_summation",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean",
+   "line": 757
+  },
+  {
+   "name": "kostka_positivity_forward",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SymmetricFunctions_v5_42.lean",
+   "line": 380
+  },
+  {
+   "name": "kostka_positivity_reverse",
+   "file": "sylva_formalization/SylvaFormalization/archive/v5_4x/SymmetricFunctions_v5_42.lean",
+   "line": 392
+  },
+  {
+   "name": "numVars_polynomial",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 229
+  },
+  {
+   "name": "CNFEncoding_soundness",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 566
+  },
+  {
+   "name": "CNFEncoding_completeness",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 582
+  },
+  {
+   "name": "initialConfigClauses_bound",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 634
+  },
+  {
+   "name": "acceptingClauses_bound",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 639
+  },
+  {
+   "name": "transitionClauses_bound",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 647
+  },
+  {
+   "name": "cellInvarianceClauses_bound",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 652
+  },
+  {
+   "name": "uniquenessClauses_bound",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 660
+  },
+  {
+   "name": "CNFEncodingPolynomialClauses",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 672
+  },
+  {
+   "name": "CNFEncodingPolynomialSize",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 689
+  },
+  {
+   "name": "CNFEncodingPolynomial_holds",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean",
+   "line": 712
+  },
+  {
+   "name": "SATVerifierPolyTime",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CookLevin.lean",
+   "line": 61
+  },
+  {
+   "name": "SAT_in_NP",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CookLevin.lean",
+   "line": 83
+  },
+  {
+   "name": "CookLevinReduction",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CookLevin.lean",
+   "line": 112
+  },
+  {
+   "name": "SAT_in_P_implies_P_eq_NP",
+   "file": "sylva_formalization/SylvaFormalization/Computability/CookLevin.lean",
+   "line": 168
+  },
+  {
+   "name": "mono",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 56
+  },
+  {
+   "name": "complement_closed",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 161
+  },
+  {
+   "name": "union_closed",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 182
+  },
+  {
+   "name": "hasSeparator",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 241
+  },
+  {
+   "name": "P_subset_NP",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 281
+  },
+  {
+   "name": "union_closed",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 293
+  },
+  {
+   "name": "SAT_in_NP",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 319
+  },
+  {
+   "name": "InP_singletape_of_multitape",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 352
+  },
+  {
+   "name": "InP_multitape_of_singletape",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 364
+  },
+  {
+   "name": "InNP_singletape_of_multitape",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 374
+  },
+  {
+   "name": "InNP_multitape_of_singletape",
+   "file": "sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean",
+   "line": 384
+  },
+  {
+   "name": "accepts_in_iff_Reaches",
+   "file": "sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean",
+   "line": 180
+  },
+  {
+   "name": "TM1toMultitapeMachine",
+   "file": "sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean",
+   "line": 227
+  },
+  {
+   "name": "TM1Compat_step",
+   "file": "sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean",
+   "line": 237
+  },
+  {
+   "name": "ModuliSpace",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory/Instanton.lean",
+   "line": 74
+  },
+  {
+   "name": "tHooftInstanton",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory/Instanton.lean",
+   "line": 83
+  },
+  {
+   "name": "electricPart",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean",
+   "line": 49
+  },
+  {
+   "name": "magneticPart",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean",
+   "line": 53
+  },
+  {
+   "name": "YangMillsHamiltonian",
+   "file": "sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean",
+   "line": 80
+  },
+  {
+   "name": "KLDivergenceNonNegative",
+   "file": "sylva_formalization/SylvaFormalization/InformationGeometry/Divergence.lean",
+   "line": 26
+  },
+  {
+   "name": "beale_kato_majda_criterion",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 353
+  },
+  {
+   "name": "sylva_ns_regularity",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 399
+  },
+  {
+   "name": "global_existence_small_data",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 405
+  },
+  {
+   "name": "weak_strong_uniqueness",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 422
+  },
+  {
+   "name": "strong_solution_uniqueness",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 432
+  },
+  {
+   "name": "ns_energy_debt_analogy",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 457
+  },
+  {
+   "name": "regularity_criterion",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 467
+  },
+  {
+   "name": "local_regularity_holds",
+   "file": "sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean",
+   "line": 517
+  },
+  {
+   "name": "comp",
+   "file": "sylva_formalization/SylvaFormalization/NPClass/PolynomialTime.lean",
+   "line": 86
+  },
+  {
+   "name": "postulate",
+   "file": "sylva_formalization/SylvaFormalization/NumberTheory/EntropyGapSpectral.lean",
+   "line": 18
+  },
+  {
+   "name": "deficiency_zero_theorem",
+   "file": "sylva_formalization/SylvaFormalization/PhysicalChemistry/ReactionNetwork.lean",
+   "line": 406
+  },
+  {
+   "name": "thermodynamic_emergence",
+   "file": "sylva_formalization/SylvaFormalization/PhysicalChemistry/ReactionNetwork.lean",
+   "line": 470
+  },
+  {
+   "name": "second_law_emergence",
+   "file": "sylva_formalization/SylvaFormalization/QuantumChemistry/PartitionFunction.lean",
+   "line": 481
+  },
+  {
+   "name": "FMO_quantum_advantage",
+   "file": "sylva_formalization/SylvaFormalization/QuantumChemistry/QuantumPhotosynthesis.lean",
+   "line": 111
+  },
+  {
+   "name": "FMO_classical_limit",
+   "file": "sylva_formalization/SylvaFormalization/QuantumChemistry/QuantumPhotosynthesis.lean",
+   "line": 148
+  },
+  {
+   "name": "StandardModelLagrangian",
+   "file": "sylva_formalization/SylvaFormalization/StandardModel/Lagrangian.lean",
+   "line": 41
+  },
+  {
+   "name": "SMRenormalizable",
+   "file": "sylva_formalization/SylvaFormalization/StandardModel/Lagrangian.lean",
+   "line": 52
+  },
+  {
+   "name": "bcsGapToTcRatioPostulate",
+   "file": "sylva_formalization/SylvaFormalization/Superconductivity/Superconductivity_Pairing_Framework.lean",
+   "line": 505
+  },
+  {
+   "name": "critical_density_formula_approx",
+   "file": "sylva_formalization/SylvaFormalization/SylvaInfrastructure/Basic.lean",
+   "line": 378
+  },
+  {
+   "name": "AgeOfUniverse_HubbleTime_relation",
+   "file": "sylva_formalization/SylvaFormalization/SylvaInfrastructure/Constants.lean",
+   "line": 1252
+  },
+  {
+   "name": "partialTraceB_PosSemidef",
+   "file": "sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean",
+   "line": 217
+  },
+  {
+   "name": "partialTraceB_trace",
+   "file": "sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean",
+   "line": 219
+  },
+  {
+   "name": "partialTraceA_PosSemidef",
+   "file": "sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean",
+   "line": 222
+  },
+  {
+   "name": "partialTraceA_trace",
+   "file": "sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean",
+   "line": 225
+  },
+  {
+   "name": "TKNN_Formula",
+   "file": "sylva_formalization/SylvaFormalization/TopologicalInsulator/ChernNumber.lean",
+   "line": 63
+  },
+  {
+   "name": "ChernNumberInteger",
+   "file": "sylva_formalization/SylvaFormalization/TopologicalInsulator/ChernNumber.lean",
+   "line": 72
+  },
+  {
+   "name": "BulkBoundaryCorrespondence2D",
+   "file": "sylva_formalization/SylvaFormalization/TopologicalInsulator/Z2Invariant.lean",
+   "line": 79
+  }
+ ],
+ "postulates": [
+  {
+   "name": "Eigenvalue",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "isEigenvalue",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "Spectrum",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "inSpectrum",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "Resolvent",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "spectralRadius",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "PositiveOp",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "CompactOp",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "E0",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "E1",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "Gap",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "nCS",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "SelfAdjoint",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "PVM",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda"
+  },
+  {
+   "name": "zig",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda"
+  },
+  {
+   "name": "zag",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda"
+  },
+  {
+   "name": "nCS",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda"
+  },
+  {
+   "name": "V",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "zeroV",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "Op",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "Channel",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "isTracePreserving",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "isCP",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "CPTP",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "Hilb",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "obHilb",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "morHilb",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "dualHilb",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "Sp",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "higherMorphism",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "dH",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "unified3",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda"
+  },
+  {
+   "name": "squeeze",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Complete.agda"
+  },
+  {
+   "name": "Pos",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Order.agda"
+  },
+  {
+   "name": "archimedean",
+   "file": "sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Order.agda"
+  },
+  {
+   "name": "irreversibility",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "canonical_structure",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "canonical_satisfies",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "stability_under_perturbation",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "complete_relative",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "rigid",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "lock_age",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "formalization_depth",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "generation_phase",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "uniqueness_phase",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "locking_phase",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "radiation_phase",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  },
+  {
+   "name": "irreversibility",
+   "file": "sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean"
+  }
+ ]
+}

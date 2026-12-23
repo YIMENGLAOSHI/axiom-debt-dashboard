@@ -1,0 +1,350 @@
+﻿id,name,layer,category,status,proof_pattern,needs_new_axiom,notes
+A-0001,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:222
+A-0002,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:253
+A-0003,strong_solution_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:286
+A-0004,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:320
+A-0005,leray_hopf_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:357
+A-0006,energy_dissipation_bound,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:395
+A-0007,sylva_ns_regularity,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:441
+A-0008,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/04_NavierStokes_Formalization_Fixed.lean:485
+A-0009,couplingHierarchy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:517
+A-0010,emergentEinsteinEquation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:568
+A-0011,chargeQuantization,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:624
+A-0012,emergentBlackHoleEntropy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:665
+A-0013,protonLifetimePrediction,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:709
+A-0014,alphaRunningDeviation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ academic/desktop_zip_extracted/05_FourForcesUnification_Formalization_Fixed.lean:750
+A-0015,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:353
+A-0016,sylva_ns_regularity,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ archive/sylva_complete/NavierStokes.lean:399
+A-0017,global_existence_small_data,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:405
+A-0018,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:422
+A-0019,strong_solution_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:432
+A-0020,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:457
+A-0021,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:467
+A-0022,leray_hopf_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:499
+A-0023,local_regularity_holds,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ archive/sylva_complete/NavierStokes.lean:516
+A-0024,global_weak_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/NavierStokes.lean:522
+A-0025,error_bound_axiom,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ archive/sylva_complete/archive/ZetaVerifier_fixed_v3.lean:231
+A-0026,bar,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ archive/sylva_complete/test_postulate.lean
+A-0027,majorana_anticommutation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ papers/topo_quantum_internet/topo_quantum_internet_Formalization.lean:63
+A-0028,FirstFourZerosRH,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ releases/quarantine/RiemannHypothesis_2026_04_variational_bootstrap.lean:289
+A-0029,yang_mills_mass_gap_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ releases/src/Complexity.lean:958
+A-0030,hodge_conjecture_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ releases/src/Hodge.lean:483
+A-0031,sylva_ns_regularity,lean,axiom,OPEN,SCHEMA,1,同名多声明（7 处），疑似公理模式 @ releases/src/NavierStokes.lean:444
+A-0032,FirstFourZerosRH,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ releases/src/RiemannHypothesis.lean:324
+A-0033,F₀,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0034,F₀,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0035,F₁,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0036,G₀,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0037,G₀,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0038,G₁,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0039,idℒ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0040,nCS,agda,postulate,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0041,nCS,agda,postulate,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0042,zag,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0043,zig,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0044,Δλ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0045,ε₀,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0046,ε₁,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0047,η₀,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0048,η₁,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/CNFCategory.agda
+A-0049,0ℂ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0050,1ℂ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0051,CPTP,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0052,Channel,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0053,Channel,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0054,Hilb,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0055,Hilb,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0056,Op,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0057,Op,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0058,Sp,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0059,V,agda,postulate,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0060,V,agda,postulate,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0061,dH,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0062,dualHilb,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0063,higherMorphism,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0064,isCP,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0065,isTracePreserving,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0066,iℂ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0067,morHilb,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0068,obHilb,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0069,unified3,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0070,zeroV,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0071,ℂ,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0072,ℂ,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Category/Quantum.agda
+A-0073,squeeze,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Complete.agda
+A-0074,distribℝ,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Field.agda
+A-0075,Pos,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Order.agda
+A-0076,archimedean,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Real/Order.agda
+A-0077,CompactOp,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0078,E0,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0079,E1,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0080,Eigenvalue,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0081,Gap,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0082,PVM,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0083,PositiveOp,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0084,Resolvent,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0085,SelfAdjoint,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0086,Spectrum,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0087,inSpectrum,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0088,isEigenvalue,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0089,nCS,agda,postulate,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0090,spectralRadius,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Agda/Sylva/Spectrum.agda
+A-0091,BerryConnection_GaugeTransformationLaw,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/BerryConnection.lean:240
+A-0092,exteriorDerivativeOfBerryConnection,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/BerryConnection.lean:311
+A-0093,BerryPhase_GaugeInvariance,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/BerryConnection.lean:386
+A-0094,BerryConnection_AsPrincipalBundleConnection,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/BerryConnection.lean:437
+A-0095,NonAbelBerryConnection_AbelLimit,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/BerryConnection.lean:502
+A-0096,BerryCurvature_KuboFormula,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/BerryCurvature.lean:186
+A-0097,FirstChernNumber_Integrality,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/BerryCurvature.lean:310
+A-0098,SchrodingerEquation_BlochBasis,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/BlochTheorem.lean:240
+A-0099,BrillouinZone_IsTorus,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/BlochTheorem.lean:321
+A-0100,causalNetworkChernSimonsLevel,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/ChernSimons.lean:455
+A-0101,numVars_polynomial,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:229
+A-0102,CNFEncoding_soundness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:566
+A-0103,CNFEncoding_completeness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:582
+A-0104,initialConfigClauses_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:634
+A-0105,acceptingClauses_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:639
+A-0106,transitionClauses_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:647
+A-0107,cellInvarianceClauses_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:652
+A-0108,uniquenessClauses_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:660
+A-0109,CNFEncodingPolynomialClauses,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:672
+A-0110,CNFEncodingPolynomialSize,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:689
+A-0111,CNFEncodingPolynomial_holds,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CNFEncoding.lean:712
+A-0112,SATVerifierPolyTime,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CookLevin.lean:61
+A-0113,SAT_in_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/CookLevin.lean:83
+A-0114,CookLevinReduction,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/CookLevin.lean:112
+A-0115,SAT_in_P_implies_P_eq_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/CookLevin.lean:168
+A-0116,mono,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:56
+A-0117,complement_closed,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:161
+A-0118,union_closed,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:182
+A-0119,hasSeparator,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:241
+A-0120,P_subset_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:281
+A-0121,union_closed,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:293
+A-0122,SAT_in_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:319
+A-0123,InP_singletape_of_multitape,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:352
+A-0124,InP_multitape_of_singletape,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:364
+A-0125,InNP_singletape_of_multitape,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:374
+A-0126,InNP_multitape_of_singletape,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/PolynomialTime.lean:384
+A-0127,accepts_in_iff_Reaches,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean:180
+A-0128,TM1toMultitapeMachine,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean:227
+A-0129,TM1Compat_step,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Computability/TM1Extended.lean:237
+A-0130,consistencyDecidable,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/CondensedMatter/Superconductivity_Meta_Theorem.lean
+A-0131,spectralConvergence,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/ContinuumLimit.lean:505
+A-0132,continuumLimitTheorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/ContinuumLimit.lean:536
+A-0133,Λ,lean,constant,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/CosmologicalThermodynamics.lean:25
+A-0134,problem,lean,constant,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/CosmologicalThermodynamics.lean:192
+A-0135,but,lean,constant,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/EinsteinCartan.lean:279
+A-0136,couplingHierarchy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification.lean:537
+A-0137,emergentEinsteinEquation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification.lean:588
+A-0138,couplingHierarchy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification_FINAL.lean:626
+A-0139,emergentEinsteinEquation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification_FINAL.lean:685
+A-0140,couplingHierarchy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean:517
+A-0141,emergentEinsteinEquation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean:568
+A-0142,chargeQuantization,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/FourForcesUnification_REVISED.lean:624
+A-0143,ParallelTransport,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory.lean:167
+A-0144,InstantonModuliDimension,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/GaugeTheory.lean:383
+A-0145,ModuliSpace,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory/Instanton.lean:74
+A-0146,tHooftInstanton,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory/Instanton.lean:83
+A-0147,electricPart,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean:49
+A-0148,magneticPart,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean:53
+A-0149,YangMillsHamiltonian,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/GaugeTheory/YangMills.lean:80
+A-0150,KLDivergenceNonNegative,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/InformationGeometry/Divergence.lean:26
+A-0151,NoncommutativeLowerBound,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/LowDepthLowerBound.lean
+A-0152,PermanentLowerBound,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/LowDepthLowerBound.lean
+A-0153,canonical_satisfies,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0154,canonical_structure,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0155,complete_relative,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0156,formalization_depth,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0157,generation_phase,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0158,irreversibility,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0159,irreversibility,agda,postulate,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0160,lock_age,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0161,locking_phase,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0162,radiation_phase,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0163,rigid,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0164,stability_under_perturbation,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0165,uniqueness_phase,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/MathematicalTools/EmergentMath.lean
+A-0166,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:353
+A-0167,sylva_ns_regularity,lean,axiom,OPEN,SCHEMA,1,同名多声明（7 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:399
+A-0168,global_existence_small_data,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:405
+A-0169,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:422
+A-0170,strong_solution_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:432
+A-0171,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:457
+A-0172,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:467
+A-0173,local_regularity_holds,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/MillenniumProblems/NavierStokes.lean:517
+A-0174,comp,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NPClass/PolynomialTime.lean:86
+A-0175,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:222
+A-0176,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:253
+A-0177,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:323
+A-0178,leray_hopf_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:376
+A-0179,energy_dissipation_bound,lean,axiom,OPEN,SCHEMA,1,同名多声明（4 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:424
+A-0180,sylva_ns_regularity,lean,axiom,OPEN,SCHEMA,1,同名多声明（7 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:470
+A-0181,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes.lean:514
+A-0182,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:222
+A-0183,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:253
+A-0184,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:323
+A-0185,leray_hopf_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:360
+A-0186,energy_dissipation_bound,lean,axiom,OPEN,SCHEMA,1,同名多声明（4 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:398
+A-0187,sylva_ns_regularity,lean,axiom,OPEN,SCHEMA,1,同名多声明（7 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:444
+A-0188,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_DEEP_COMPLETED.lean:489
+A-0189,beale_kato_majda_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:222
+A-0190,weak_strong_uniqueness,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:253
+A-0191,regularity_criterion,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:323
+A-0192,leray_hopf_existence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:360
+A-0193,energy_dissipation_bound,lean,axiom,OPEN,SCHEMA,1,同名多声明（4 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:398
+A-0194,sylva_ns_regularity,lean,axiom,OPEN,SCHEMA,1,同名多声明（7 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:444
+A-0195,ns_energy_debt_analogy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/NavierStokes_REVISED.lean:488
+A-0196,postulate,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/NumberTheory/EntropyGapSpectral.lean:18
+A-0197,thermodynamicLimitExists,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/NumericalVerification.lean:217
+A-0198,finite_element_singular_degradation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/NumericalVerification.lean:340
+A-0199,deficiency_zero_theorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/PhysicalChemistry/ReactionNetwork.lean:406
+A-0200,thermodynamic_emergence,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/PhysicalChemistry/ReactionNetwork.lean:470
+A-0201,second_law_emergence,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumChemistry/PartitionFunction.lean:481
+A-0202,FMO_quantum_advantage,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumChemistry/QuantumPhotosynthesis.lean:111
+A-0203,FMO_classical_limit,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumChemistry/QuantumPhotosynthesis.lean:148
+A-0204,HolographicEntanglementEntropy,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumGravity.lean:91
+A-0205,BlackHoleInformation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumGravity.lean:229
+A-0206,ER_EPR,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumGravity.lean:268
+A-0207,JTGravitySYK,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/QuantumGravity.lean:310
+A-0208,RH_statement,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/RiemannHypothesis.lean:83
+A-0209,nontrivial_zero_in_critical_strip,lean,placeholder,PLACEHOLDER,PLACEHOLDER,0,PLACEHOLDER @ sylva_formalization/SylvaFormalization/RiemannHypothesis.lean:208
+A-0210,zero_conjugate_symmetry,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/RiemannHypothesis.lean:267
+A-0211,hardys_theorem_infinitely_many_zeros_on_line,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/RiemannHypothesis.lean:332
+A-0212,zero_density_lower_bound_critical_line,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/RiemannHypothesis.lean:348
+A-0213,SAT_is_NPComplete,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SAT.lean:1720
+A-0214,ThreeSAT_is_NPComplete,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SAT.lean:1761
+A-0215,CircuitSAT_is_NPComplete,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SAT.lean:1947
+A-0216,SAT_CircuitSAT_equivalent,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SAT.lean:1990
+A-0217,planar_3sat_np_complete,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SAT.lean:2127
+A-0218,max_2sat_apx_hardness,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SAT.lean:2137
+A-0219,universal_constant_derivation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_CategoryTheory.lean:459
+A-0220,Λ.,lean,constant,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_CategoryTheory.lean:507
+A-0221,causal_precedence_transitive_axiom,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/SYLVA_Causality.lean:148
+A-0222,arrow_of_time_from_past_hypothesis_axiom,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/SYLVA_Causality.lean:270
+A-0223,VicsekPhaseTransition,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_CollectiveIntelligence.lean:656
+A-0224,GaltonOxAccuracy,lean,placeholder,PLACEHOLDER,PLACEHOLDER,0,结论为 True 的空公理 @ sylva_formalization/SylvaFormalization/SYLVA_CollectiveIntelligence.lean:973
+A-0225,c.,lean,constant,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Complexity.lean:189
+A-0226,mathematics_is_hub_domain,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_ConnectionLaws.lean:1698
+A-0227,bridge_conjecture,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_ConsciousnessBridge.lean:200
+A-0228,is,lean,constant,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_CosmologicalConstant.lean:17
+A-0229,systematicity_principle,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:153
+A-0230,blending_optimality,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:225
+A-0231,feathers_exaptation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:400
+A-0232,novelty_search_deception_advantage,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:460
+A-0233,schumpeter_growth_thesis,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:511
+A-0234,pasteur_principle,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:595
+A-0235,creativity_universal_search,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Creativity.lean:636
+A-0236,duality_preserves_maxwell,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Duality.lean:167
+A-0237,hamiltonian_energy_conservation_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:227
+A-0238,master_equation_probability_conservation_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:471
+A-0239,boltzmann_h_nonnegative_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:633
+A-0240,h_theorem_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:685
+A-0241,Λ,lean,constant,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:706
+A-0242,Λ,lean,constant,OPEN,SCHEMA,1,同名多声明（3 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/SYLVA_Dynamics.lean:724
+A-0243,utilitarian_monotonic,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Ethics.lean:57
+A-0244,sgd_generalization,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Evolution.lean:1616
+A-0245,weight_sharing_reduces_cost,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Evolution.lean:1624
+A-0246,integral_control_eliminates_steady_state_error,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Feedback.lean:352
+A-0247,moyal_star_associative_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Geometry.lean:436
+A-0248,physical_univalence,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_HomotopyType.lean:78
+A-0249,P_neq_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_Incompleteness.lean:303
+A-0250,shannon_entropy_maximum,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_Information.lean:175
+A-0251,von_neumann_entropy_subadditivity,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Information.lean:252
+A-0252,small_world_property,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Network.lean:218
+A-0253,ba_model_scale_free,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Network.lean:287
+A-0254,value_iteration_convergence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean:214
+A-0255,ramsey_golden_rule,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean:423
+A-0256,metabolic_control_summation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_OptimalControl.lean:503
+A-0257,yinyang_implies_er_epr,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_QuantumGravity.lean:130
+A-0258,it_from_qubit,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean:98
+A-0259,quantum_information_unity,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean:172
+A-0260,page_curve_continuous,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_QuantumInformationUnity.lean:221
+A-0261,TalebTrichotomyClassification,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:662
+A-0262,ResilienceEfficiencyTradeoffAxiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:681
+A-0263,RobustStabilityTheorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:715
+A-0264,LipschitzBoundProperty,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:723
+A-0265,AdaptiveResilienceImprovement,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:845
+A-0266,EcosystemResiliencePositive,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:857
+A-0267,FinancialContagionNonlinear,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Resilience.lean:864
+A-0268,kuramoto_symmetry_breaking_phase_transition,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean:808
+A-0269,symmetry_determines_universality_class,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean:867
+A-0270,gauge_symmetry_implies_topological_invariants,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_Symmetry.lean:981
+A-0271,universal_symmetry_exists,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SYLVA_UniversalSymmetry.lean:207
+A-0272,G_eff,lean,constant,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SpectralAction.lean:495
+A-0273,spectralDimension_completeGraph_divergence,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SpectralAction.lean:581
+A-0274,StandardModelLagrangian,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/StandardModel/Lagrangian.lean:41
+A-0275,SMRenormalizable,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/StandardModel/Lagrangian.lean:52
+A-0276,LayerTransitionTheorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean:244
+A-0277,StratifiedBerryPhaseTheorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean:293
+A-0278,Z2BerryPhase,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/StratifiedTopologicalInsulator.lean:314
+A-0279,kagome_flat_band_rep_theory_origin,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Superconductivity/Superconductivity_Material_Derivation.lean
+A-0280,layered_d_compound_representation_constraints,agda,postulate,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Superconductivity/Superconductivity_Material_Derivation.lean
+A-0281,bcsGapToTcRatioPostulate,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/Superconductivity/Superconductivity_Pairing_Framework.lean:505
+A-0282,critical_density_formula_approx,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SylvaInfrastructure/Basic.lean:378
+A-0283,AgeOfUniverse_HubbleTime_relation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SylvaInfrastructure/Constants.lean:1252
+A-0284,GLRep,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/SymmetricFunctions.lean:485
+A-0285,partialTraceB_PosSemidef,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean:217
+A-0286,partialTraceB_trace,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean:219
+A-0287,partialTraceA_PosSemidef,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean:222
+A-0288,partialTraceA_trace,lean,axiom,OPEN,SCHEMA,1,同名多声明（2 处），疑似公理模式 @ sylva_formalization/SylvaFormalization/TOE_SYLVA_Solutions/InformationGeometry_Theorems.lean:225
+A-0289,TKNN_Formula,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/TopologicalInsulator/ChernNumber.lean:63
+A-0290,ChernNumberInteger,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/TopologicalInsulator/ChernNumber.lean:72
+A-0291,BulkBoundaryCorrespondence2D,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/TopologicalInsulator/Z2Invariant.lean:79
+A-0292,torsion_finite,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:69
+A-0293,MordellWeil_finite_generated,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:121
+A-0294,weak_MordellWeil,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:178
+A-0295,descent_lemma,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:184
+A-0296,canonical_height_quadratic,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:216
+A-0297,canonical_height_positive,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:220
+A-0298,height_pairing_positive_definite,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:229
+A-0299,Regulator_positive,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:260
+A-0300,BSD_known_rank_0,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:321
+A-0301,BSD_known_rank_1,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:325
+A-0302,Gross_Zagier_formula,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/BSD_Rank_amputated.lean:333
+A-0303,couplingHierarchy,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean:511
+A-0304,emergentEinsteinEquation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean:562
+A-0305,chargeQuantization,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/FourForcesUnification_DEEP_COMPLETED.lean:618
+A-0306,error_bound_axiom,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/ZetaVerifier_fixed_v3.lean:193
+A-0307,blochState_normalized,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean:237
+A-0308,BlochState.differentiable,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean:286
+A-0309,fderiv_commute_Berry,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BerryConnection_Framework_v5_42.lean:842
+A-0310,brillouinZone_homeo_torus_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean:331
+A-0311,SchrodingerOperator,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean:467
+A-0312,SchrodingerEigenvalueProblem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean:482
+A-0313,BlochBasisCompleteness,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/BlochTheorem_BrillouinZone_v5_42.lean:569
+A-0314,partialTraceB,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:291
+A-0315,partialTraceA,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:292
+A-0316,partialTraceB_PosSemidef,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:295
+A-0317,partialTraceB_trace,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:297
+A-0318,partialTraceA_PosSemidef,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:299
+A-0319,partialTraceA_trace,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/Module04_InformationGeometry_v5_42.lean:301
+A-0320,CookLevin,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean:372
+A-0321,IsPlanar,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean:541
+A-0322,planar_3sat_np_complete,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean:645
+A-0323,P_neq_NP,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SAT_CookLevin_v5_42.lean:707
+A-0324,holographic_entropy_bound,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVABridging_Theorems_v5_42.lean:325
+A-0325,BerryConnection_GaugeTransformationLaw,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_BerryGaugeTransformation_v5_44.lean:5
+A-0326,causal_precedence_reflexive_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:101
+A-0327,causal_precedence_transitive_axiom,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:105
+A-0328,H_theorem,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:591
+A-0329,DensityOperatorTrace,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:603
+A-0330,DensityOperatorLog,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:608
+A-0331,arrow_of_time_from_past_hypothesis_axiom,lean,axiom,CLEARED,CLEARABLE,0,archive 重复声明，主副本已在册 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_Causality_v5_42.lean:698
+A-0332,hjb_satisfaction,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean:83
+A-0333,q_learning_convergence,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean:534
+A-0334,metabolic_control_summation,lean,axiom,CLEARED,CLEARABLE,0,同名 theorem/def 已存在，可降级为定义+定理 @ sylva_formalization/SylvaFormalization/archive/v5_4x/SYLVA_OptimalControl_v5_42.lean:757
+A-0335,PSL2R_isometry_axiom,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:165
+A-0336,HyperbolicLaplacian_invariant,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:260
+A-0337,Selberg_Eigenvalue_Conjecture,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:303
+A-0338,PrimeGeodesicTheorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:350
+A-0339,SelbergZeta_analytic_continuation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:376
+A-0340,trivialZerosFromGammaPoles,lean,placeholder,PLACEHOLDER,PLACEHOLDER,0,PLACEHOLDER @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:433
+A-0341,HilbertPolya_Conjecture_statement,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:481
+A-0342,WeilExplicitFormula_Riemann,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:586
+A-0343,SelbergTraceFormula,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:598
+A-0344,Lindenstrauss_QUE_theorem,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SelbergZeta_SpectralTheory_v5_42.lean:633
+A-0345,energyMomentumConservation,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean:547
+A-0346,NambuGoto_eq_Polyakov_classical,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean:593
+A-0347,holographicPrinciple,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/StringTheory_QuantumGravity_v5_42.lean:866
+A-0348,kostka_positivity_forward,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SymmetricFunctions_v5_42.lean:380
+A-0349,kostka_positivity_reverse,lean,axiom,OPEN,PRIMITIVE,1,PRIMITIVE @ sylva_formalization/SylvaFormalization/archive/v5_4x/SymmetricFunctions_v5_42.lean:392
