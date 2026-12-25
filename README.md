@@ -1,5 +1,7 @@
 # axiom-debt-dashboard — 公理债务仪表盘（research-os S9 · 编号 19）
 
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 > 来源猜想：**C-002 占位公理可清偿为定理**（research-os 登记册）·
 > 上游：TOE-SYLVA `DEVELOPMENT_DIRECTIONS.md` §1.4 / §2.1（公理审计与分层）
 > 状态：`RUNNING`（零硬件，纯审计工具）· 2026-12-23
